@@ -1,0 +1,1 @@
+export { DeleteTierModal } from './DeleteTierModal';

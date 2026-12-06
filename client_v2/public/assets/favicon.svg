@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="harbor/adblock">
+  <rect width="512" height="512" rx="113" ry="113" fill="#fbf7f1"/>
+  <rect x="1" y="1" width="510" height="510" rx="112" ry="112" fill="none" stroke="#e5dfd3" stroke-width="2"/>
+  <path d="M256 96 L384 140 L384 260 Q384 360 256 416 Q128 360 128 260 L128 140 Z"
+        fill="rgba(74,122,92,0.08)" stroke="#4a7a5c" stroke-width="18" stroke-linejoin="round"/>
+  <line x1="184" y1="208" x2="328" y2="328" stroke="#a64a40" stroke-width="26" stroke-linecap="round"/>
+  <line x1="328" y1="208" x2="184" y2="328" stroke="#a64a40" stroke-width="26" stroke-linecap="round"/>
+</svg>
